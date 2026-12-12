@@ -1,9 +1,12 @@
 # The platform as a product: who it is for, what it solves for them, and what it will not do.
 # Owner: the platform team. Read by the design check (rules P1 to P6).
 name: Internal developer platform
-mission: >-
-  A product team goes from an idea to a safe change in production in one day,
-  without waiting for another team, and an agent can do the routine part of that work inside the same limits.
+mission: >-  
+  Developers can create, deploy and operate new services safely and independently,
+  without waiting for other teams. The platform provides a consistent and automated
+  path from development to production.
+
+
 owner: platform
 productOwner: Platform product manager (platform team)
 
