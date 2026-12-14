@@ -25,8 +25,17 @@ users:
     problems:
       - problem: They cannot see what their team spends on cloud and on AI tools.
         evidence: Asked in the quarterly planning review; finance sends one total per month
+  - id: coding-agent
+    kind: agent
+    who: Coding agents that open pull requests for product teams, in the IDE and in CI
+    problems:
+      - problem: Agents guess how to build and deploy each repo, and get it wrong in different ways.
+        evidence: Review comments on agent pull requests in team-checkout over one month
+      - problem: The only way an agent can act today is with a developer's personal token.
+        evidence: Token audit by the security enabling team
+
 
 nonGoals:
   - Running the product teams' services for them. Teams own and operate what they build.
   - A portal before the APIs. The portal shows and approves what the APIs and Git already do.
-  - Supporting every tool a team has ever used. One supported path per need; others are on their own.
+  - Supporting every tool a team has ever used. One supported path per need; others are on their own.;
