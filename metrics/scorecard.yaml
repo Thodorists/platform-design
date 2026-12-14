@@ -62,3 +62,5 @@ metrics:
 avoid:
   - metric: Number of pull requests merged
     why: Splitting work into more pull requests raises it; so does churn.
+  - metric: Share of code written by AI
+    why: It rises when agents write more code, whether or not the change helps, and it says nothing about failures.
